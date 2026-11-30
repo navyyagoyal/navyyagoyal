@@ -20,7 +20,7 @@
 - Semester 1 lab projects and building daily problem-solving habits
 
 ## Connect With Me
-- LinkedIn : https://www.linkedin.com/in/navya-goyal-1a1045428/
+- LinkedIn : https://www.linkedin.com/in/navyyagoyal
 - Email : 
 
 # Developer Portfolio
